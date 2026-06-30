@@ -1,0 +1,6 @@
+# The subprojects below are independent git repositories with their own remotes.
+# They are linked from the README, not stored in this repo. Ignoring them keeps git
+# from embedding them as gitlinks (broken half-submodules) on a stray `git add .`.
+codecrafters-claude-code-go/
+ninefive-git-go/
+ninefive-lru-cache-go/
