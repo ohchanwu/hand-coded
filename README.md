@@ -18,6 +18,9 @@ linked here, not stored in this repo, so this README is the index to them.
   the "Build Your Own Claude Code" challenge on
   [CodeCrafters](https://codecrafters.io/challenges/claude-code), an LLM-powered coding
   assistant built from scratch in Go.
+- [algorithm-practice](https://github.com/ohchanwu/algorithm-practice): a collection of my
+  solutions to online algorithm problems. Recently, I've switched my language of choice
+  from Python to Java.
 
 ## Why hand-code in the age of agentic AI
 
@@ -35,7 +38,7 @@ junior developers who lean on AI from day one risk plateauing as "permanent begi
 productive in the short term but unable to grow into senior roles.
 
 The mechanism is straightforward. Coding by hand forces you to build what Peter Naur
-called a *theory* of the program, a working mental model of how the parts relate. An agent
+called a _theory_ of the program, a working mental model of how the parts relate. An agent
 generates correct-looking output without that theory, so the theory never forms in you
 either.
 
@@ -50,7 +53,7 @@ fluency. You cannot review code you cannot read, and you cannot redirect an agen
 wrong path you would not have spotted yourself.
 
 Orosz, who has mostly stopped writing code by hand because agents do it as fast, still
-opens the IDE because he likes to *know* that he can. Even the strongest "AI does it all"
+opens the IDE because he likes to _know_ that he can. Even the strongest "AI does it all"
 voice keeps the capability in reserve.
 
 ### The protocol the literature converges on
