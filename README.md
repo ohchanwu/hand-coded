@@ -21,6 +21,7 @@ linked here, not stored in this repo, so this README is the index to them.
 - [algorithm-practice](https://github.com/ohchanwu/algorithm-practice): a collection of my
   solutions to online algorithm problems. Recently, I've switched my language of choice
   from Python to Java.
+- [bootcamp-java-exercises](https://github.com/ohchanwu/bootcamp-java-exercises):
 
 ## Why hand-code in the age of agentic AI
 
